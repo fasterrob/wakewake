@@ -1,0 +1,29 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Click the menu bar icon
+        2. Turn on Disable Sleep
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: WakeWake version
+      placeholder: v1.0.0
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.2 (Apple Silicon)

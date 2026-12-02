@@ -55,6 +55,10 @@ scripts/
 1. In WakeWake: turn off both toggles, click **Revoke** (removes the sudoers rule) and turn off **Open at login**
 2. Quit and delete `/Applications/WakeWake.app`
 
+## Contributing
+
+Changes go through issues and pull requests — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 MIT
